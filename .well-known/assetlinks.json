@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sortcomida.app",
+      "sha256_cert_fingerprints": [
+        "37:33:54:67:32:CB:DD:46:A3:FC:F0:64:52:66:E1:62:C5:67:42:63:9B:97:74:88:AE:C4:CC:93:B5:DA:FB:93"
+      ]
+    }
+  }
+]
