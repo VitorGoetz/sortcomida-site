@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>SortComida · Sala da Sessão Premiada</title>
+<title>SortComida · Sala do Banquete Premiado</title>
 <link rel="icon" href="../icone.png">
-<!-- Página do QR code / link da sala da Sessão Premiada (app: Services/GroupLink.cs).
+<!-- Página do QR code / link da sala do Banquete Premiado (app: Services/GroupLink.cs).
      Com o app instalado e o link verificado (/.well-known/assetlinks.json), o Android nem abre esta página.
      Senão: no Android tenta abrir o app (sortcomida://sala?c=...) e, sem o app, vai para a Play Store. -->
 <style>
@@ -26,24 +26,24 @@
 <body>
 <main>
   <img src="../icone.png" alt="SortComida">
-  <h1 id="title">Sala da Sessão Premiada</h1>
+  <h1 id="title">Sala do Banquete Premiado</h1>
   <p id="intro">Abra o SortComida para entrar na sala.</p>
   <div class="code" id="code"></div>
   <a class="btn primary" id="open" href="#">Abrir no app</a>
   <a class="btn ghost" id="get" href="https://play.google.com/store/apps/details?id=com.sortcomida.app">Baixar no Google Play</a>
-  <p id="hint">Sem o app? Instale e, perto de quem criou a sala, use o código acima em 🏆 Sessão › Entrar.</p>
+  <p id="hint">Sem o app? Instale e, perto de quem criou a sala, use o código acima em 🍽️ Banquete › Entrar.</p>
 </main>
 <script>
 (function () {
   var T = {
-    pt: { title: "Sala da Sessão Premiada", intro: "Abra o SortComida para entrar na sala.", open: "Abrir no app",
-          get: "Baixar no Google Play", hint: "Sem o app? Instale e, perto de quem criou a sala, use o código acima em 🏆 Sessão › Entrar. A sala funciona por Bluetooth e Wi-Fi: deixe-os ligados.",
+    pt: { title: "Sala do Banquete Premiado", intro: "Abra o SortComida para entrar na sala.", open: "Abrir no app",
+          get: "Baixar no Google Play", hint: "Sem o app? Instale e, perto de quem criou a sala, use o código acima em 🍽️ Banquete › Entrar. A sala funciona por Bluetooth e Wi-Fi: deixe-os ligados.",
           bad: "Link de sala inválido. Peça o código para quem criou a sala." },
-    en: { title: "Award Night room", intro: "Open SortComida to join the room.", open: "Open in the app",
-          get: "Get it on Google Play", hint: "No app yet? Install it and, near the person who created the room, use the code above in 🏆 Awards › Join. The room works over Bluetooth and Wi-Fi: keep them on.",
+    en: { title: "Award Banquet room", intro: "Open SortComida to join the room.", open: "Open in the app",
+          get: "Get it on Google Play", hint: "No app yet? Install it and, near the person who created the room, use the code above in 🍽️ Banquet › Join. The room works over Bluetooth and Wi-Fi: keep them on.",
           bad: "Invalid room link. Ask the room creator for the code." },
-    es: { title: "Sala de la Sesión Premiada", intro: "Abre SortComida para entrar a la sala.", open: "Abrir en la app",
-          get: "Descargar en Google Play", hint: "¿Sin la app? Instálala y, cerca de quien creó la sala, usa el código de arriba en 🏆 Sesión › Entrar. La sala funciona por Bluetooth y Wi-Fi: mantenlos encendidos.",
+    es: { title: "Sala del Banquete Premiado", intro: "Abre SortComida para entrar a la sala.", open: "Abrir en la app",
+          get: "Descargar en Google Play", hint: "¿Sin la app? Instálala y, cerca de quien creó la sala, usa el código de arriba en 🍽️ Banquete › Entrar. La sala funciona por Bluetooth y Wi-Fi: mantenlos encendidos.",
           bad: "Enlace de sala no válido. Pide el código a quien creó la sala." }
   };
   var lang = (navigator.language || "pt").slice(0, 2).toLowerCase();
